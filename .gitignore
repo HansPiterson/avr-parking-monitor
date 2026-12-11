@@ -1,0 +1,21 @@
+# CodeVisionAVR build output
+hardware/Debug/
+hardware/Release/
+*.cof
+*.obj
+*.sym1
+*.sym2
+*.sym3
+*.str1
+*.cci
+*.fct
+*.cwp
+*.prj~
+# Proteus
+Project Backups/
+*.workspace
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
